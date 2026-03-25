@@ -1,0 +1,868 @@
+pie(btype.tb)
+pie(btype.tb					# create the pie chart for ta	ble btype#
+      main="Pie Chart"			# put the title#
+      col=c("blue","red",			# coloring the pie parts of each element#
+      "yellow","green"))
+pie(btype.tb					# create the pie chart for ta	ble btype#
+      main="Pie Chart",			# put the title#
+      col=c("blue","red",			# coloring the pie parts of each element#
+      "yellow","green"))
+pie(btype.tb,					# create the pie chart for ta	ble btype#
+      main="Pie Chart",			# put the title#
+      col=c("blue","red",			# coloring the pie parts of each element#
+      "yellow","green"))
+task
+head(task)
+head(task,3)					# print out the first 3 observations
+rank(task)
+sort(task)
+rank(task)
+range(task)
+max(task) - min(task)
+diff(range(task))
+summary(task)
+task.sm[5]
+summary(task)#
+task.sm=summary(task)#
+task.sm[5]
+summary(task)#
+task.sm=summary(task)#
+task.sm[5]-task.sm[2]
+quantile(task, 0.5)#
+quantile(task, 0.25)
+quantile(task, 0.5)#
+Q1=quantile(task, 0.25)#
+Q3=quantile(task,0.75)#
+Q3-Q1
+quantile(task, c(0.25, 0.75))
+diff(quantile(task, c(0.25, 0.75)))
+IQR(task)
+var(task)
+sd(task)		# sqrt(var(task))
+m=mean(task)
+n=length(task)
+sum((task-m)^2)/(n-1)
+table(ind)
+ind=task>30
+table(ind)
+task(ind)
+ind=task>30#
+table(ind)#
+task(ind)
+ind=task>30#
+table(ind)#
+task[ind]
+ind=task>30#
+table(ind)#
+task[ind]#
+!ind#
+task[!ind]#
+sum(ind)
+boxplot(task, col="skyblue")
+?boxplot
+boxplot(task, col="skyblue", horizontal=T, main="HW Q2.2 (b)")
+hist(task, col="darkblue", main="HW Q2.3 (a)")
+hist(task, col="lightblue", main="HW Q2.3 (a)")
+hist(task, col="lightblue", main="HW Q2.3 (a)", breaks=c(10, 20, 40, 50, 60))
+hist(task, col="lightblue", main="HW Q2.3 (a)", freq=F)
+hist(task, col="lightblue", main="HW Q2.3 (a)", prob=T)
+x=1:100
+x
+seq(1,100, by=2)  		# odd numbers from 1 to 100#
+seq(2,100, by=2)		# even numbers from 1 to 100#
+seq(3,100, by=3)
+seq(19,55, len=8)
+hist(task, col="lightblue", main="HW Q2.3 (a)", freq=F, breaks=seq(19,55,len=8))
+breaks=seq(19,55,len=8))
+hist(task, col="lightblue", main="HW Q2.3 (a)", freq=F, xlim=c(0,1000), ylim=c(0,0.2), breaks=seq(19,55,len=8))
+hist(task, col="lightblue", main="HW Q2.3 (a)", freq=F, xlim=c(0,100), ylim=c(0,0.2), breaks=seq(19,55,len=8))
+dotplot(task)
+dotchart(task)
+library(BHH2)				# calling the library to know if it worked yet?
+dotchart(task)
+dotPlot(task)
+dotPlot(task, pch=19)		# pch is choice of plot symblols
+points(mean(task), 1, pch=17, col="red")
+points(mean(task), 0.1, pch=17, col="red")
+dotPlot(task, pch=19)		# pch is choice of plot symblols	 #
+points(mean(task), 0, pch=17, col="red")
+dotPlot(task, pch=19)		# pch is choice of plot symblols	 #
+points(mean(task), 0, pch=17, col="red")#
+text(25, 0.5, mean(task))
+text(30,0.5,paste("=Mean", round(mean(task))))
+dotPlot(task, pch=19)		# pch is choice of plot symblols	 #
+points(mean(task), 0, pch=17, col="red")#
+text(30,0.5,paste("=Mean", round(mean(task))))
+text(30,0.5,paste("=Mean", round(mean(task),4)))
+dotPlot(task, pch=19)		# pch is choice of plot symblols	 #
+points(mean(task), 0, pch=17, col="red")#
+text(30,0.5,paste("=Mean", round(mean(task),4)))
+dotPlot(task, pch=19)		# pch is choice of plot symblols	 #
+points(mean(task), 0, pch=17, col="red")#
+text(30,0.5,paste("Mean=", round(mean(task),4)))
+plot(task, pch=19, type="b", lty=2, col="red")
+dnorm(0)#
+1/sqrt(2*pi)
+pnorm(0)
+qnorm(0.95)
+rnorm(100)
+hist(zrs, col="lightblue", freq=F)
+zrs=rnorm(100)#
+#
+hist(zrs, col="lightblue", freq=F)
+choose (10,2)*0.4^2 *0.6*8
+choose (10,2)*0.4^2 *0.6^8
+choose (10,2)*0.4^2 *0.6^8#
+dbinmom(2, 10, 0.4)#
+dbinmom(3, 10, 0.4)
+choose (10,2)*0.4^2 *0.6^8#
+dbinom(2, 10, 0.4)#
+dbinom(3, 10, 0.4)
+choose (10,2)*0.4^2 *0.6^8#
+dbinom(2, 10, 0.4)#
+dbinom(3, 10, 0.4)#
+dbinmom((2,3), 10, 0.4) # P(X=2 and 3) seperately computed#
+dbinmom(2:4, 10, 0.4) # P(X=2, 3, and 4)
+choose (10,2)*0.4^2 *0.6^8#
+dbinom(2, 10, 0.4)#
+dbinom(3, 10, 0.4)#
+dbinom((2,3), 10, 0.4) # P(X=2 and 3) seperately computed#
+dbinom(2:4, 10, 0.4) # P(X=2, 3, and 4)
+choose (10,2)*0.4^2 *0.6^8#
+dbinom(2, 10, 0.4)#
+dbinom(3, 10, 0.4)#
+dbinom(c(2,3), 10, 0.4) # P(X=2 and 3) seperately computed#
+dbinom(2:4, 10, 0.4) # P(X=2, 3, and 4)
+sum(dbinom(0:2, 10, 0.4))
+pdbinom(2, 10, 0.4)
+pbinom(2, 10, 0.4)
+gbinom(0.5, 10, 0.4)
+qbinom(0.5, 10, 0.4)
+rbinom(0.5, 10, 0.4)
+rbinom(50, 10, 0.4)
+x=rbinom(50, 10, 0.4)
+x
+hist(x, col="lightblue")
+plot(x,x^2)
+x=-5:5#
+plot(x,x^2)
+x=-5:5#
+plot(x,x^2, type="1")
+x=-5:5#
+plot(x,x^2, type="l")
+x=seq(-5:5, len=100)#
+plot(x,x^2, type="l")
+x=seq(-5,5, len=100)#
+plot(x,x^2, type="l")
+x=seq(-5,5, len=100)#
+plot(x,x^2, type="l")#
+lines(x, 2*x^2, col="red")
+lines(x, 2*x^2, lty=2)
+x=seq(-5,5, len=100)#
+plot(x,x^2, type="l")#
+lines(x, 2*x^2, lty=2
+x=seq(-5,5, len=100)#
+plot(x,x^2, type="l")#
+lines(x, 2*x^2, lty=2)
+x=seq(-5,5, len=100)#
+plot(x,x^2, type="l")#
+lines(x, 2*x^2, col="red", lty=2)
+x=seq(-4,4, len=100)#
+plot(x, dnorm(x), type="l")
+x=seq(-4,4, len=100)#
+plot(x, dnorm(x), type="l")#
+lines(x, dnorm(x,0,2), col="red")
+matrix(1:6, nrow=2, ncol=3)
+matrix(1:6, nrow=2, ncol=3, byrow=T)
+matrix(c(2,3,7,2,2,4), 2, 3)
+?matrix
+x=matrix(1:6, nrow=2, ncol=3)
+x
+x=matrix(1:6, nrow=2, ncol=3)#
+y=matrix(c(2,3,7,2,2,4), 2, 3)#
+#
+x+y#
+x*y
+y
+t(x)
+x%*%t(y)
+x>3
+x[1,2]
+x[1,1:3]
+x[1,]
+x[,2]
+rbind(x,y)
+cbind(x,y)
+apply(x, 1, sum)
+apply(x, 1, mean)
+x = matrix(rchisq(100*n, 3), 100, n)
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		apply(x, 1, mean)
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", main=past("sample size =",n))
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", main=paste("sample size =",n))
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", freq=F, main=paste("sample size =",n))
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", freq=F, main=paste("sample size =",n))#
+		tmp=seq(0,10,len=100)#
+		lines(tmp, dnorm(tmp, 2, sqrt(6/n), col="blue"))
+n=10#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", freq=F, main=paste("sample size =",n))#
+		tmp=seq(0,10,len=100)#
+		lines(tmp, dnorm(tmp, 2, sqrt(6/n)), col="blue", lwd=2)
+par(mfrow=c(3,1))#
+n=10#
+for (n in c(10,30,100)){		#
+		x = matrix(rchisq(100*n, 3), 100, n)#
+		mx=apply(x, 1, mean)#
+		hist(mx, col="lightpink", freq=F, xlim=c(0,6),#
+			   main=paste("sample size =",n))#
+		tmp=seq(0,10,len=100)#
+		lines(tmp, dnorm(tmp, 3, sqrt(6/n)), col="blue", lwd=2)#
+}
+task=c{44, 55, 37, 32, 26, 2$}#
+qqnorm(task)
+task=c(44, 55, 37, 32, 26, 2$)#
+qqnorm(task)
+leisure=c(14, 25, 22, 38, 16, 26, 19, 23, 41, 33)
+length(leisure)
+library(BHH2)
+dotPlot(leisure, pch=19)
+lm=mean(leisure)
+lsd=sd(leisure)
+(leisure - lm)/lsd
+(l4 -lm)/lsd
+(14 -lm)/lsd
+(25-lm)/lsd
+scale(leisure)
+abs(lzsc)>3
+lzsc=scale(leisure)#
+abs(lzsc)>3
+sum(abs(lzsc)>3)
+leisure == 23
+which (leisure == 23)
+which (leisure > 23)
+qqnorm(leisure)
+qqnorm(leisure, pch=19)
+qqline(leisure, col="red", lty=3)
+shapiro.test(leisure)
+t.test(leisure, alt)
+t.test(leisure, alt="two.sided")
+t.test(leisure, mu=18, alt="two.sided")
+mean(leisure)
+median(leisure)
+t.test(leisure, mu=18, conf.level=0.99)
+t.test(leisure, mu=18, alt="greater")
+summary(F1)
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)
+# Two Independent Samples#
+# ----------------------------------------------------------------------------------#
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)#
+summary(F2)
+# ----------------------------------------------------------------------------------#
+# Two Independent Samples#
+# ----------------------------------------------------------------------------------#
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)#
+summary(F2)#
+#
+length(F1); length(F2)
+# ----------------------------------------------------------------------------------#
+# Two Independent Samples#
+# ----------------------------------------------------------------------------------#
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)#
+summary(F2)#
+#
+length(F1); length(F2)#
+#
+par(mfrow=c(1,2))#
+qqnorm(F1, pch=19); qqline(F1, col="red")
+# ----------------------------------------------------------------------------------#
+# Two Independent Samples#
+# ----------------------------------------------------------------------------------#
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)#
+summary(F2)#
+#
+length(F1); length(F2)#
+#
+par(mfrow=c(1,2))#
+qqnorm(F1, pch=19, main="F1"); qqline(F1, col="red")#
+qqnorm(F2, pch=19, main="F2"); qqline(F2, col="red")
+library(nortest)#
+ad.test(leisure)
+# Normality of sample#
+library(nortest)#
+ad.test(leisure)
+shapiro.test(F1)
+F1.sw=shapiro.test(F1)
+F1.sw
+F1.sw$W
+names(F1.sw)
+F1.sw$p.val
+F1.sw$method
+F1.sw=round(shapiro.test(F1)$p.val,4)
+F1.sw
+qqnorm(F1, pch=19, main=paste("F1: SW =", F1.sw)); qqline(F1, col="red")
+F1.sw=shapiro.test(F1)#
+F1.sw=round(shapiro.test(F1)$p.val,4)#
+F2.sw=shapiro.test(F2)#
+F2.sw=round(shapiro.test(F2)$p.val,4)#
+qqnorm(F1, pch=19, main=paste("F1: SW =", F1.sw)); qqline(F1, col="red")#
+qqnorm(F2, pch=19, main=paste("F2: SW =", F1.sw)); qqline(F2, col="red")
+par(mfrow=c(1,2))#
+F1.sw=shapiro.test(F1)#
+F1.sw=round(shapiro.test(F1)$p.val,4)#
+F2.sw=shapiro.test(F2)#
+F2.sw=round(shapiro.test(F2)$p.val,4)#
+qqnorm(F1, pch=19, main=paste("F1: SW =", F1.sw)); qqline(F1, col="red")#
+qqnorm(F2, pch=19, main=paste("F2: SW =", F1.sw)); qqline(F2, col="red")
+F1=c(20.2, 22.9, 23.3, 20.0, 19.4, 22.0, 22.1, 22.0, 21.9, 21.5, 19.7, 21.5, 20.9)#
+F2=c(22.2, 23.5, 21.5, 23.5, 22.4, 23.8, 22.4, 20.4, 21.0, 24.7)#
+#
+summary(F1)#
+summary(F2)#
+#
+length(F1); length(F2)
+par(mfrow=c(1,2))#
+F1.sw=shapiro.test(F1)#
+F1.sw=round(shapiro.test(F1)$p.val,4)#
+F2.sw=shapiro.test(F2)#
+F2.sw=round(shapiro.test(F2)$p.val,4)#
+qqnorm(F1, pch=19, main=paste("F1: SW =", F1.sw)); qqline(F1, col="red")#
+qqnorm(F2, pch=19, main=paste("F2: SW =", F1.sw)); qqline(F2, col="red")
+par(mfrow=c(1,2))#
+F1.sw=shapiro.test(F1)#
+F1.sw=round(shapiro.test(F1)$p.val,4)#
+F2.sw=shapiro.test(F2)#
+F2.sw=round(shapiro.test(F2)$p.val,4)#
+qqnorm(F1, pch=19, main=paste("F1: SW =", F1.sw)); qqline(F1, col="red")#
+qqnorm(F2, pch=19, main=paste("F2: SW =", F2.sw)); qqline(F2, col="red")
+var.test(F1,F2)
+t.test(F1, F2, var.equal=T)
+t.test(F2, F1, var.equal=T)
+par(mfrow=c(1,2))#
+boxplot(F1, col="lightpink")#
+boxplot(F2, col="lightpink")
+par(mfrow=c(1,2))#
+boxplot(F1, col="lightpink", ylim=c(18,25))#
+boxplot(F2, col="lightpink", ylim=c(18,25))
+boxplot(F1, F2, col=c("lightblue", "lightpink"))
+t.test(F1, F2, var.equal=F)
+t.test(F1, F2)
+mCPP=c(1.1, 1.3, 0.8, 1.7, 1.4, 0.1, 0.5, 1.6,-0.5) #
+placebo=c(0.5,-0.3, 0.6, 0.3, 0.7,-0.2, 0.6, 0.9,-1.5)
+mCPP=c(1.1, 1.3, 0.8, 1.7, 1.4, 0.1, 0.5, 1.6,-0.5)
+mCPP=c(1.1, 1.3, 0.8, 1.7, 1.4, 0.1, 0.5, 1.6, -0.5)
+placebo=c(0.5,-0.3, 0.6, 0.3, 0.7,-0.2, 0.6, 0.9,-1.5)
+di=mCPP - placebo
+mCPP=c(1.1, 1.3, 0.8, 1.7, 1.4, 0.1, 0.5, 1.6, -0.5)#
+placebo=c(0.5,-0.3, 0.6, 0.3, 0.7,-0.2, 0.6, 0.9,-1.5)#
+#
+length(mCPP); length(placebo)#
+di=mCPP - placebo
+di
+t.test(di)
+t.text(mCPP, placebo, paired=T)
+t.test(mCPP, placebo, paired=T)
+t.test(mCPP, placebo)
+attach(ToothGrowth)
+dose<- factor(dose)
+contrasts(supp)<-contr.sum(2)
+contrasts(dose)<-contr.sum(3)
+supp
+dose
+ToothGrowth
+Ybar_jk <- tapply(len,list(supp,dose),mean)
+Ybar_jk
+attach(mtcars)
+f_cyl <-(cyl)
+Ybar_j <- tapply(mpg,f_cyl,mean)#
+Ybar_dot <-mean(Ybar_j)#
+alpha_j <- Ybar_j -Ybar_dot
+Ybar_dot
+alpha_j
+lm(mpg-f_cyl)
+lm(mp~f_cyl)
+lm(mpg~f_cyl)
+lm(mpg-f_cyl)
+lm(mpg~f_cyl)#
+Ybar_j
+cyl6<- as.numeric(f_cyl==6)#
+cyl8<- as.numeric(f_cyl==8)
+cyl6
+cyl8'
+cyl8
+cyl8<- as.numeric(f_cyl==8)
+attach(ToothGrowth)#
+dose<- factor(dose)#
+contrasts(supp)<-contr.sum(2)#
+contrasts(dose)<-contr.sum(3)
+ToothGrowth
+len(ToothGrowth)
+# fit the null model:#
+model0<- lm(len ~ supp)#
+# fit the full model:#
+model1<- lm(len~supp+dose)
+model0
+(0.73)^2
+# --- Load data ---#
+acc <- read.csv("/Users/khoinguyenpham/Library/CloudStorage/OneDrive-CalPolyPomona/STA 4350/accidents.csv", header = TRUE, stringsAsFactors = FALSE)#
+#
+# Make factors with explicit order#
+acc$Time <- factor(acc$Time, levels = c("M","A"), labels = c("Morning","Afternoon"))#
+acc$Day  <- factor(acc$Day,  levels = c("W","S","H"),#
+                   labels = c("Weekday","Saturday","Holiday"))#
+#
+# Quick check#
+acc#
+#
+# --- One-way ANOVA: Accidents ~ Day ---#
+fit_day <- aov(Accidents ~ Day, data = acc)#
+summary(fit_day)      # ANOVA table (balanced, so Type I = Type II = Type III)#
+anova(fit_day)        # shows SS, df, MS, F#
+#
+# Group means and fitted values/residuals#
+aggregate(Accidents ~ Day, data = acc, mean)#
+acc$Yhat_day <- fitted(fit_day)#
+acc$E_day    <- residuals(fit_day)#
+#
+# --- Two-way ANOVA: Accidents ~ Time * Day (with interaction) ---#
+fit_2way <- aov(Accidents ~ Time * Day, data = acc)#
+summary(fit_2way)#
+anova(fit_2way)#
+#
+# Extract SS pieces to verify#
+ss <- anova(fit_2way)[,"Sum Sq"]#
+names(ss) <- rownames(anova(fit_2way))#
+ss#
+SS_A  <- ss["Time"]                 # Time (A)#
+SS_B  <- ss["Day"]                  # Day  (B)#
+SS_AB <- ss["Time:Day"]             # Interaction#
+SS_E  <- ss["Residuals"]            # Error#
+SS_T  <- sum((acc$Accidents - mean(acc$Accidents))^2)#
+c(SS_A=SS_A, SS_B=SS_B, SS_AB=SS_AB, SS_E=SS_E, SS_T=SS_T)#
+#
+# Expected numeric check for this dataset:#
+# SS_A = 12, SS_B = 74, SS_AB = 14, SS_E = 16, SS_T = 116#
+#
+# --- Means table (cell, row, column, grand) ---#
+with(acc, tapply(Accidents, list(Time, Day), mean))   # cell means#
+aggregate(Accidents ~ Time, data = acc, mean)         # Time means#
+aggregate(Accidents ~ Day,  data = acc, mean)         # Day means#
+mean(acc$Accidents)                                   # grand mean#
+#
+# --- Interaction plot (visual check for interaction) ---#
+with(acc, interaction.plot(x.factor = Day,#
+                           trace.factor = Time,#
+                           response = Accidents,#
+                           type = "b", pch = 19, lwd = 2,#
+                           xlab = "Day Type", ylab = "Mean Accidents",#
+                           main = "Two-way ANOVA: Accidents by Time × Day"))#
+#
+# --- Optional: fitted values & residuals for the 2-way model ---#
+acc$Yhat_2way <- fitted(fit_2way)#
+acc$E_2way    <- residuals(fit_2way)#
+acc
+attach(ToothGrowth)#
+dose<- factor(dose)#
+contrasts(supp)<-contr.sum(2)#
+contrasts(dose)<-contr.sum(3)#
+#
+# fit the null model:#
+model0<- lm(len ~ supp)#
+# fit the full model:#
+model1<- lm(len~supp+dose)#
+# calculate RSS1 ( full model RSS - model1):#
+Yhat_1 <- fitted(model1)#
+cbind(ToothGrowth, Yhat_1)#
+RSS1 <- sum((len-Yhat_1)^2)#
+RSS1#
+RSS1<- sum(residuals(model1)^2)#
+RSS1#
+#RSS of null model (model1):#
+RSS0<- sum(residuals(model0)^2)#
+RSS0#
+delta_SS<-RSS0-RSS1#
+delta_SS#
+#
+RegSS0<-sum((fitted(model0)-mean(len))^2)#
+RegSS0#
+RegSS1<-sum((fitted(model1)-mean(len))^2)#
+RegSS1#
+delta_SSp<-RegSS1-RegSS0#
+delta_SSp#
+#F-test stat:#
+r<-2#
+c<-3#
+p0<-r-1#
+p1<-r+c-2#
+n<- nrow(ToothGrowth)#
+F_ts<-((RSS0-RSS1)/(c-1))/(RSS1/(n-r-c+1))#
+F_ts#
+#
+Fts<-(delta_SSp/(p1-p0))/(RSS1/(n-p1-1))#
+Fts#
+#
+#p-value:#
+p_val <- pf(F_ts, c-1, n-r-c+1, lower.tail=FALSE)#
+p_val#
+anova(model0, model1)#
+lm(anova(model0, model1))
+job <- read.csv("/Users/khoinguyenpham/Library/CloudStorage/OneDrive-CalPolyPomona/STA 4350/job_market.csv", header = TRUE, stringsAsFactors = FALSE)
+job
+setwd("/Users/khoinguyenpham/Library/CloudStorage/OneDrive-CalPolyPomona/STA 4350/Final project")#
+bre<- read.csv("Breast Cancer Wisconsin (Diagnostic).csv")#
+str(bre)#
+# Y = 1 if malignant - M #
+# Y = 0 if benign - B#
+summary(bre)#
+n_total <- nrow(bre); n_total#
+# Clean dataset#
+bre$id <- NULL#
+bre$X  <- NULL   # if it's all NA#
+lapply(bre,anyNA)#
+#
+# EDA:#
+#
+# univariate summaries of some variables:#
+#
+# summary statistics and histogram#
+# since radius_mean, texture_se and area_worst are QUANTITATIVE/NUMERICAL:#
+summary(bre$radius_mean)#
+hist(bre$radius_mean, main = "radius_mean")
+# frequency table and barplot since bre$Cancer / diagnosis is QUALITATIVE/CATEGORICAL:#
+bre$Cancer <- ifelse(bre$diagnosis == "M", 1, 0)#
+table(bre$Cancer)#
+prop.table(table(bre$Cancer))#
+barplot(table(bre$Cancer))
+# multiple logistic regression using three predictors:#
+mlr1 <- glm(Cancer ~ area_mean+ scale(concave.points_mean),#
+            data = bre, family = binomial)#
+summary(mlr1)#
+#
+mlr2 <- glm(Cancer ~ area_mean +#
+           scale(texture_mean) +#
+           scale(concave.points_mean) +#
+           scale(symmetry_mean) +#
+           scale(concave.points_worst) +#
+           scale(symmetry_worst),#
+            data = bre, family = binomial)#
+summary(mlr2)#
+#
+make_roc <- function(y,ph,clr="red",new_plot=TRUE,dt=0.001) {#
+#
+	# sequence of tau values at which to evaluate and plot (fpr(tau),sens(tau)):#
+	taus <- seq(0,1,dt)#
+#
+	# create vectors to store the sensitivity and fpr values for each tau value:#
+	sens <- numeric(length(taus))#
+	fpr <- numeric(length(taus))#
+#
+	# calculate the sensitivity and fpr values:#
+	for (i in seq_along(taus)) {#
+		sens[i] <- mean(ph[y==1] > taus[i])#
+		fpr[i] <- mean(ph[y==0] > taus[i])#
+	}#
+#
+	# if the user wants a new plotting window, make one:#
+	if (new_plot) {#
+	  plot(NA,NA,type="n",xlim=c(0,1),ylim=c(0,1),#
+	       xlab="False Positive Rate",ylab="Sensitivity")#
+	  abline(h=c(0,1),v=c(0,1),a=0,b=1)#
+	}#
+#
+	# draw the ROC curve:#
+	lines(fpr,sens,col=clr,lwd=3)#
+#
+}
+n_total#
+set.seed(4350)#
+niter <- 1000#
+for (i in 1:niter) {#
+#
+  # training data set:#
+  train <- sample(n_total,n_total*0.7)#
+#
+  # test data set:#
+  test <- seq_len(n_total)[-train]#
+ fit_train<- glm(Cancer ~  area_mean+ scale(concave.points_mean) +  scale(symmetry_mean) + scale(concave.points_worst) + scale(symmetry_worst),data=bre[train, ], family = binomial)#
+   # predict on the training data:#
+  pre_resp_train <- predict(fit_train,type="response")#
+  # predict on the test data:#
+  pre_resp_test <- predict(fit_train,type="response",newdata=bre[test, ])#
+#
+  # add the training and test ROC curves (with transparency) to the current plot#
+  make_roc(bre$Cancer[train],pre_resp_train,clr=rgb(1,0,0,0.02),new_plot=FALSE)#
+  make_roc(bre$Cancer[test],pre_resp_test ,clr=rgb(0,0,1,0.02),new_plot=FALSE)#
+#
+}#
+pre1 <- predict(mlr1, type="response")#
+pre1#
+pre2 <- predict(mlr2, type="response")#
+pre2#
+make_roc(bre$Cancer, pre1, clr = "red", new_plot=TRUE)#
+make_roc(bre$Cancer, pre2, clr = "blue", new_plot=FALSE)
+n_total#
+set.seed(4350)#
+niter <- 1000#
+for (i in 1:niter) {#
+#
+  # training data set:#
+  train <- sample(n_total,n_total*0.7)#
+#
+  # test data set:#
+  test <- seq_len(n_total)[-train]#
+ fit_train<- glm(Cancer ~  area_mean+ scale(concave.points_mean) +  scale(symmetry_mean) + scale(concave.points_worst) + scale(symmetry_worst),data=bre[train, ], family = binomial)#
+   # predict on the training data:#
+  pre_resp_train <- predict(fit_train,type="response")#
+  # predict on the test data:#
+  pre_resp_test <- predict(fit_train,type="response",newdata=bre[test, ])#
+#
+  # add the training and test ROC curves (with transparency) to the current plot#
+  make_roc(bre$Cancer[train],pre_resp_train,clr=rgb(1,0,0,0.02),new_plot=FALSE)#
+  make_roc(bre$Cancer[test],pre_resp_test ,clr=rgb(0,0,1,0.02),new_plot=FALSE)#
+#
+}
+# STA 4350#
+#HW6#
+#
+# ----- DATA LOADING -----#
+setwd("/Users/khoinguyenpham/Library/CloudStorage/OneDrive-CalPolyPomona/STA 4350/HW4")#
+icu <- read.table("icu_data.txt", header = TRUE)#
+attach(icu)#
+#
+n_total <- nrow(icu); n_total#
+#
+fit <- glm(sta ~ age + sex + factor(race),family = binomial)#
+summary(fit)#
+#
+eta_hat <- -2.92162 + 0.02602 * age + (-0.01246)*sex + (-1.00538)*(race==2) +0.21536*(race==3)#
+#
+pre <- predict(fit, type="link")#
+#
+pi_hat <- exp(eta_hat) /(1+exp(eta_hat))#
+#
+pre_resp <- predict(fit, type="response"); pre_resp#
+#
+tau <- 0.5#
+#
+y_hat <- as.numeric(pi_hat > tau)#
+system.time(#
+for (i in 1:n_total) {#
+#
+	# fit the model excluding observation i:#
+	mlr <- glm(sta ~ age + sex + factor(race),family = binomial, data=icu ,subset=-i)#
+#
+	# predict on observation i:#
+	pi_hat_if [i] <- 0.2#
+#
+})#
+pi_hat_if #
+y_hat_if  <- as.numeric(pi_hat_if  > tau)#
+y_hat_if #
+#
+mean(y_hat_if == icu$sta)#
+y_hat <- as.numeric(predict(fit,type="response") > tau)#
+mean(y_hat == icu$sta)#
+#
+make_roc <- function(y,ph,clr="red",new_plot=TRUE,dt=0.001) {#
+#
+	# sequence of tau values at which to evaluate and plot (fpr(tau),sens(tau)):#
+	taus <- seq(0,1,dt)#
+#
+	# create vectors to store the sensitivity and fpr values for each tau value:#
+	sens <- numeric(length(taus))#
+	fpr <- numeric(length(taus))#
+#
+	# calculate the sensitivity and fpr values:#
+	for (i in seq_along(taus)) {#
+		sens[i] <- mean(ph[y==1] > taus[i])#
+		fpr[i] <- mean(ph[y==0] > taus[i])#
+	}#
+#
+	# if the user wants a new plotting window, make one:#
+	if (new_plot) {#
+	  plot(NA,NA,type="n",xlim=c(0,1),ylim=c(0,1),#
+	       xlab="False Positive Rate",ylab="Sensitivity")#
+	  abline(h=c(0,1),v=c(0,1),a=0,b=1)#
+	}#
+#
+	# draw the ROC curve:#
+	lines(fpr,sens,col=clr,lwd=3)#
+#
+}#
+n <- nrow(icu)#
+make_roc(sta, pre_resp)#
+set.seed(4350)#
+niter <- 1000#
+for (i in 1:niter) {#
+#
+  # training data set:#
+  train <- sample(n,n/2)#
+#
+  # test data set:#
+  test <- seq_len(n)[-train]#
+ fit_train<- glm(sta ~ age + sex + factor(race),data=icu[train, ], family = binomial)#
+   # predict on the training data:#
+  pre_resp_train <- predict(fit_train,type="response")#
+  # predict on the test data:#
+  pre_resp_test <- predict(fit_train,type="response",newdata=icu[test,])#
+#
+  # add the training and test ROC curves (with transparency) to the current plot#
+  make_roc(sta[train],pre_resp_train,clr=rgb(1,0,0,0.02),new_plot=FALSE)#
+  make_roc(sta[test],pre_resp_test ,clr=rgb(0,0,1,0.02),new_plot=FALSE)#
+#
+}#
+#
+summary(icu)#
+fit_more <- glm(sta ~ age + sex + factor(race) + can + cpr + sys + hra + pre + typ + fra + loc, family = binomial)#
+summary(fit_more )#
+pre_resp_more <- predict(fit_more, type="response"); pre_resp_more#
+make_roc(sta, pre_resp, new_plot=TRUE)#
+make_roc(sta, pre_resp_more, clr = "orange", new_plot=FALSE)#
+#
+n <- nrow(icu)#
+pi_hat_d<-numeric(n)#
+#
+system.time(#
+for (i in 1:n) {#
+#
+	# fit the model excluding observation i:#
+	fit_more_i <- glm(sta ~ age + sex + factor(race) + can + cpr + sys + hra + pre + typ + fra + loc, family = binomial,#
+	           data=icu,subset=-i)#
+#
+	# predict on observation i:#
+	pi_hat_d[i] <- predict(fit_more_i,newdata=icu[i,],type="response")#
+#
+})#
+#
+head(round(pi_hat_d, 4))
+make_roc(bre$Cancer, pre1)
+# ----- DATA LOADING  -----#
+setwd("/Users/khoinguyenpham/Library/CloudStorage/OneDrive-CalPolyPomona/STA 4350/Final project")#
+bre<- read.csv("Breast Cancer Wisconsin (Diagnostic).csv")#
+str(bre)#
+# Y = 1 if malignant - M #
+# Y = 0 if benign - B#
+summary(bre)#
+n_total <- nrow(bre); n_total
+# frequency table and barplot since bre$Cancer / diagnosis is QUALITATIVE/CATEGORICAL:#
+bre$Cancer <- ifelse(bre$diagnosis == "M", 1, 0)#
+table(bre$Cancer)#
+prop.table(table(bre$Cancer))
+# multiple logistic regression using three predictors:#
+mlr1 <- glm(Cancer ~ area_mean+ scale(concave.points_mean),#
+            data = bre, family = binomial)#
+summary(mlr1)#
+#
+mlr2 <- glm(Cancer ~ area_mean +#
+           scale(texture_mean) +#
+           scale(concave.points_mean) +#
+           scale(symmetry_mean) +#
+           scale(concave.points_worst) +#
+           scale(symmetry_worst),#
+            data = bre, family = binomial)#
+summary(mlr2)
+make_roc <- function(y,ph,clr="red",new_plot=TRUE,dt=0.001) {#
+#
+	# sequence of tau values at which to evaluate and plot (fpr(tau),sens(tau)):#
+	taus <- seq(0,1,dt)#
+#
+	# create vectors to store the sensitivity and fpr values for each tau value:#
+	sens <- numeric(length(taus))#
+	fpr <- numeric(length(taus))#
+#
+	# calculate the sensitivity and fpr values:#
+	for (i in seq_along(taus)) {#
+		sens[i] <- mean(ph[y==1] > taus[i])#
+		fpr[i] <- mean(ph[y==0] > taus[i])#
+	}#
+#
+	# if the user wants a new plotting window, make one:#
+	if (new_plot) {#
+	  plot(NA,NA,type="n",xlim=c(0,1),ylim=c(0,1),#
+	       xlab="False Positive Rate",ylab="Sensitivity")#
+	  abline(h=c(0,1),v=c(0,1),a=0,b=1)#
+	}
+make_roc <- function(y,ph,clr="red",new_plot=TRUE,dt=0.001) {#
+#
+	# sequence of tau values at which to evaluate and plot (fpr(tau),sens(tau)):#
+	taus <- seq(0,1,dt)#
+#
+	# create vectors to store the sensitivity and fpr values for each tau value:#
+	sens <- numeric(length(taus))#
+	fpr <- numeric(length(taus))#
+#
+	# calculate the sensitivity and fpr values:#
+	for (i in seq_along(taus)) {#
+		sens[i] <- mean(ph[y==1] > taus[i])#
+		fpr[i] <- mean(ph[y==0] > taus[i])#
+	}#
+#
+	# if the user wants a new plotting window, make one:#
+	if (new_plot) {#
+	  plot(NA,NA,type="n",xlim=c(0,1),ylim=c(0,1),#
+	       xlab="False Positive Rate",ylab="Sensitivity")#
+	  abline(h=c(0,1),v=c(0,1),a=0,b=1)#
+	}#
+#
+	# draw the ROC curve:#
+	lines(fpr,sens,col=clr,lwd=3)#
+#
+}
+n_total#
+set.seed(4350)
+niter <- 1000#
+for (i in 1:niter) {#
+#
+  # training data set:#
+  train <- sample(n_total,n_total*0.7)#
+#
+  # test data set:#
+  test <- seq_len(n_total)[-train]#
+ fit_train<- glm(Cancer ~  area_mean+ scale(concave.points_mean) +  scale(symmetry_mean) + scale(concave.points_worst) + scale(symmetry_worst),data=bre[train, ], family = binomial)#
+   # predict on the training data:#
+  pre_resp_train <- predict(fit_train,type="response")#
+  # predict on the test data:#
+  pre_resp_test <- predict(fit_train,type="response",newdata=bre[test, ])#
+#
+  # add the training and test ROC curves (with transparency) to the current plot#
+  make_roc(bre$Cancer[train],pre_resp_train,clr=rgb(1,0,0,0.02),new_plot=FALSE)#
+  make_roc(bre$Cancer[test],pre_resp_test ,clr=rgb(0,0,1,0.02),new_plot=FALSE)#
+#
+}#
+pre1 <- predict(mlr1, type="response")#
+#
+pre2 <- predict(mlr2, type="response")#
+#
+make_roc(bre$Cancer, pre1, new_plot=TRUE)#
+make_roc(bre$Cancer, pre2, clr = "blue", new_plot=FALSE)
+pre_larger<- predict(mlr2, type = "response")#
+make_roc(bre$Cancer, pre_larger, clr = "orange", new_plot=TRUE)
